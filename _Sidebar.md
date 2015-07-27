@@ -6,7 +6,7 @@
 
 * [Xamarin Forms Csharp or XAML](/MvvmCross/MvvmCross-Forms/wiki/Xamarin-Forms-Csharp-or-XAML)
 
-* [Shared Projects vs. Portable Class Libraries](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Shared-Project-vs.-Portable-Class-Liraries)
+* [Shared Projects vs. Portable Class Libraries](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Shared-Project-vs.-Portable-Class-Libraries)
 
 * [MvvMCross Navigation and Pageflow](https://github.com/MvvmCross/MvvmCross-Forms/wiki/About-MvvM-Navigation-and-Pageflow)
 
