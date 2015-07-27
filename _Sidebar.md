@@ -12,7 +12,7 @@
 
 * [Two Core Classes That You Must Maintain in an MvvmCross-Forms App](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Two-Core-Classes-That-You-Must-Maintain-in-an-MvvmCross-Forms-App)
 
-* [Example 1 Very Simple Example Demonstrating Setup, MvvM Binding and ViewModel Navigation](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Example-1-Very-Simple-Example-Demonstrating-Setup,--MvvM-Binding-and-ViewModel-Navigation)
+* [Example 1 Very Simple Example Demonstrating Setup, MvvM Binding and ViewModel Navigation](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Example-1-Very-Simple-Example-Demonstrating-Setup,-MvvM-Binding-and-ViewModel-Navigation)
 
     * [C#](https://github.com/MvvmCross/MvvmCross-Forms/wiki/Example-1-C%23)
 
