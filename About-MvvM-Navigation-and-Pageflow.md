@@ -1,6 +1,6 @@
 Navigation in MvvM is all about executing a command that moves you from one Page to another. In the simplest of situations there is a one to one relationship between Page classes and View Model classes and when you navigate your current Page and ViewModel are disposed and you move to a new Page and ViewModel.
 
-Is there any situation where Page and ViewModel are not one to one, e.g. one ViewModel with multiple Pages to choose from? Well yes, one of us [stefandevo](https://github.com/stefandevo) recently added functionality to allow for loading a different View depending on the Device geometry.
+Is there any situation where Page and ViewModel are not one to one, e.g. one ViewModel with multiple Pages to choose from? Well yes, one of us [stefandevo](/stefandevo) recently added functionality to allow for loading a different View depending on the Device geometry.
 
 How about one Page with many ViewModels? I don't think this need would ever arise.
 
@@ -14,7 +14,7 @@ Modern practice recommends Convention over Configuration as it means less coding
 
 As an example take a look at the Xamarin XAML page below. I have highlighted where the XAML configures and binds to the Page.
 
-![XAML Page showing the configuration](https://github.com/MvvmCross/MvvmCross-Forms/blob/master/WikiImages/ConventioOverConfiguration.png)
+![XAML Page showing the configuration](/MvvmCross/MvvmCross-Forms/blob/master/WikiImages/ConventioOverConfiguration.png)
 
 If you were adapting that page to work with MvvmCross you must remove that configuration.
 
