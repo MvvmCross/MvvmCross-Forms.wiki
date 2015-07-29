@@ -1,6 +1,6 @@
 There are two core classes that you need to write in your App to gain access to the MvvmCross-Forms framework. They cannot be provided via a NuGet package, however if you start your App by cloning one of the Samples, these classes will already exist, but you may need to modify them.
 
-![Shows how App components relate](https://github.com/MvvmCross/MvvmCross-Forms/blob/master/WikiImages/HowAppRelates.png)
+![Shows how App components relate](/MvvmCross/MvvmCross-Forms/blob/master/WikiImages/HowAppRelates.png)
 
 In the above diagram we see the anatomy of an MvvmCross-Forms App. The two core classes have been shaded.
 
