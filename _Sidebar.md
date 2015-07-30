@@ -19,3 +19,5 @@
     * [C#](/MvvmCross/MvvmCross-Forms/wiki/Example-1-C%23)
 
     * [XAML](/MvvmCross/MvvmCross-Forms/wiki/Example-1-XAML)
+
+* [Example 2 Demonstrating Restful API and Mvvm Browser Plugin](/MvvmCross/MvvmCross-Forms/wiki/Example-2-an-App-that-uses-Restful-Web-Services-and-also-the-MvvM-Web-Browser-Plugin)
