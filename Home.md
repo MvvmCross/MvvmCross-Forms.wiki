@@ -18,11 +18,14 @@ The easiest way to get started with MvvmCross-Forms is to pick one of the sample
 
 **Current State and Future Direction**
 
-Currently there is just one sample but it has two versions, one for C# and one for XAML. This example demonstrates the very basics of an MvvmCross-Forms application: Setup, MvvM View ViewModel binding, MvvM Commands and Navigation.
+Currently there are just two samples each having two versions, one for C# and one for XAML. The first example demonstrates the very basics of an MvvmCross-Forms application: Setup, MvvM View ViewModel binding, MvvM Commands and Navigation.
 
-From here we plan to release a second sample originally written by one of us [Tomasz Cielecki](https://github.com/Cheesebaron) seven months ago. Tomasz is the original founder of MvvmCross-Forms. This example is a simple App where you search for information about a Movie, get a list of results that you can open and then Navigate to a page of details. It uses an MvvmCross plug-in called Web Browser that sends requests to a Web Site and uses the returned information. This is a timely Example as it uses [Newtonsoft.Json (Json.net)](https://github.com/JamesNK/Newtonsoft.Json) and currently we have users who have reported problems with Json.net.
+The second sample originally written by one of us [Tomasz Cielecki](/Cheesebaron) seven months ago. Tomasz is the original founder of MvvmCross-Forms. This example is a simple App where you search for information about a Movie, get a list of results that you can open and then Navigate to a page of details. It uses an MvvmCross plug-in called Web Browser that sends requests to a Web Site and uses the returned information.
+
+Almost every App one can imagine will need to access a Restful Web Service. In this example you enter the name of a Movie and it sends this off to the Restful web service at "api.themoviedb.org/3/" and gets back a json packet that it decodes using [Newtonsoft.Json (Json.net)](/JamesNK/Newtonsoft.Json) and presents as a list.
+
+Clicking an item navigates to the Detailed page where the details from the json are displayed. From here we can click a link that brings up the native web browser using the MvvmCross Web Browser plugin and displays more information. 
 
 There are a number of possibilities for the future. We are looking at adding automated testing to the samples specifically [Xamarin UITest](http://developer.xamarin.com/guides/testcloud/uitest/intro-to-uitest/). This is an advanced form of testing where each form element is given an identifier so that UITest can simulate sending input to these elements and reading back outputs.
 
 We can be guided by your feedback as to anything you would like demonstrated, please raise an issue against the [MvvmCross-Forms issues page](https://github.com/MvvmCross/MvvmCross-Forms/issues).
-
