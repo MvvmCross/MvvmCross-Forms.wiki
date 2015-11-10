@@ -32,7 +32,7 @@ MvvmCross not only fully implements the MvvM Pattern it also has additional feat
 
 **Enter Forms Presenters**
 
-For  MvvmCross to work with Xamarin Forms we needed to develop a set of components called Gorms Presenters. We reached this point about six months after the release of Xamarin Forms.
+For  MvvmCross to work with Xamarin Forms we needed to develop a set of components called Forms Presenters. We reached this point about six months after the release of Xamarin Forms.
 
 Then in order to make it easy for developers to fast track into MvvmCross Xamarin Forms we needed to develop a set of example solutions together with a Wiki that takes them through the technology example by example. The examples can then be cloned and adapted as a starting point for a solution.
 
